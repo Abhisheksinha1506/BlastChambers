@@ -15,6 +15,9 @@ A development base and playable rebuild of Blast Chamber, built from the files i
 - `reference/generated-docs/`: machine-written summaries, kept for completeness. They contain errors; see CONTEXT.md section 6.
 - `tests/`: automated test suites (see below).
 
+
+![BlastChambers Architecture](docs/architecture.svg)
+
 ## The game
 
 You have a **timebomb strapped to your body**. A glowing crystal sits in a riveted chamber that you **rotate by pushing the flashing arrow pads** on the side walls — the crystal, players and gravity all turn with it. Carry the crystal into a **colored goal** to score.
