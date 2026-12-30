@@ -15,29 +15,7 @@ A development base and playable rebuild of Blast Chamber, built from the files i
 - `reference/generated-docs/`: machine-written summaries, kept for completeness. They contain errors; see CONTEXT.md section 6.
 - `tests/`: automated test suites (see below).
 
-![BlastChambers Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
-        UI["sim.js, ui.js"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["padSide, turnsFor, rectHit, head"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Express"]
-        Audit["[AUDIT] Browser localStorage state (client-only)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Screenshot of Blast Chamber](docs/screenshot.jpg)
 
 ## The game
 
